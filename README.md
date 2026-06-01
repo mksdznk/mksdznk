@@ -1,13 +1,15 @@
 # 👋 Hello, I'm Maks Dežnak!
 
 ### **Blockchain Developer in Training**
-I'm currently immersed in a **Web3 & Solidity Bootcamp**, building a strong foundation in blockchain development, smart contracts, and decentralized applications. I'm passionate about the potential of decentralized systems to reshape the digital landscape.
+I'm currently immersed in a **Web3 & Solidity**, building a strong foundation in blockchain development, smart contracts, and decentralized applications. I'm passionate about the potential of decentralized systems to reshape the digital landscape.
 
 ---
 
-## 🚀 Current Learning Journey: Web3 Bootcamp
+## 🚀 Current Learning Journey: 
 
-I'm enrolled in an intensive bootcamp to transition from Web2 to Web3. The curriculum is hands-on and covers the following core areas:
+Researching Web3 protocols, and learning by testing and experimenting.
+
+I completed an intensive bootcamp to transition from Web2 to Web3. The curriculum is hands-on and covers the following core areas:
 *   **Smart Contract Development:** Writing secure and efficient smart contracts in Solidity.
 *   **Ethereum Ecosystem:** Deep dive into the Ethereum Virtual Machine (EVM), gas optimization, and client development.
 *   **DeFi & Protocols:** Understanding and building decentralized finance applications and common protocol patterns.
